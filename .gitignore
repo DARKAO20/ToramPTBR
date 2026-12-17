@@ -17,7 +17,7 @@ htmlcov/
 
 # Aplicativo e dados locais
 *.log
-logs/
+logs/*.log
 registros/
 banco/*.db
 banco/*.sqlite
@@ -47,7 +47,6 @@ huggingface_cache/
 build/
 dist/
 Saida/
-*.spec
 
 # IDE / sistema
 .vscode/
