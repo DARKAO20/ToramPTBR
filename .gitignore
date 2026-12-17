@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Testes e qualidade
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Aplicativo e dados locais
+*.log
+logs/
+registros/
+banco/*.db
+banco/*.sqlite
+banco/*.sqlite3
+config.json
+configuracoes/config.json
+glossario.json
+backups/
+backups_*/
+capturas/
+capturas_ocr/
+*.tmp
+*.bak
+*.invalido
+
+# Modelos e pesos baixados
+models/
+modelos/
+hf_cache/
+huggingface_cache/
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# Builds
+build/
+dist/
+Saida/
+*.spec
+
+# IDE / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
