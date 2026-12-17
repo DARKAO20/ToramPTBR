@@ -28,7 +28,9 @@ Tradutor de tela do **Toram Online (PC/Steam)** para português brasileiro. O ap
 2. Extraia/clona o repositório.
 3. Execute `rodar.bat`.
 
-O script cria um ambiente virtual, instala `requirements.txt` e, quando o provedor configurado é `opus`, instala também `requirements-opus.txt`.
+O script cria um ambiente virtual e verifica as dependências antes de iniciar. Ele só executa a instalação pelo pip quando detecta alguma biblioteca ausente, evitando repetir a verificação/instalação completa em toda abertura. Quando o provedor configurado é `opus`, também verifica as bibliotecas de `requirements-opus.txt`.
+
+Se você atualizar manualmente as versões das dependências, execute os comandos de instalação abaixo dentro do ambiente `.venv`.
 
 Para instalar manualmente:
 
