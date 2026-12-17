@@ -54,7 +54,7 @@ class Config:
     perfil_traducao: str = "completo"
     idioma_origem: str = "en"
     idioma_destino: str = "pt-BR"
-    provedor: str = "google"           # automatico | google | mymemory | deepl | libretranslate | nenhum
+    provedor: str = "opus"             # padrão local: inglês → português; serviços externos são opcionais
     chave_deepl: str = ""
     chave_azure: str = ""
     regiao_azure: str = ""
