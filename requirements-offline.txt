@@ -1,0 +1,3 @@
+# Opcional: tradução offline. Instale também o pacote de idioma English -> Portuguese
+# pelo gerenciador de modelos do Argos Translate.
+argostranslate>=1.9.6

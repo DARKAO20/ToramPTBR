@@ -1,0 +1,7 @@
+# Dependências opcionais do OPUS-MT local.
+# Para RTX NVIDIA, instale primeiro o PyTorch com CUDA compatível:
+# https://pytorch.org/get-started/locally/
+torch>=2.2
+transformers>=4.38,<5
+sentencepiece>=0.2.0
+safetensors>=0.4.0
